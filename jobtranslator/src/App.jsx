@@ -191,12 +191,20 @@ export default function App() {
         )}
       </main>
 
-      <footer className="footer">
-        <p>
-          Fatto con sarcasmo costruttivo e un pizzico di Claude AI.{" "}
-          <span className="footer-note">Nessun recruiter è stato maltrattato.</span>
-        </p>
-      </footer>
+<footer className="footer">
+  <p>
+    Fatto con sarcasmo costruttivo e un pizzico di Claude AI.{" "}
+    <span className="footer-note">Nessun recruiter è stato maltrattato.</span>
+  </p>
+  
+    className="bmc-btn"
+    href="https://buymeacoffee.com/jobtruth"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    ☕ Offrimi un caffè
+  </a>
+</footer>
     </div>
   );
 }

@@ -466,3 +466,23 @@ body {
   .textarea-footer { flex-wrap: wrap; gap: 0.5rem; }
   .btn-primary { width: 100%; text-align: center; }
 }
+
+.bmc-btn {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.5rem 1.25rem;
+  background: var(--yellow);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.875rem;
+  border-radius: 3px;
+  text-decoration: none;
+  border: 1.5px solid var(--ink);
+  transition: all 0.15s;
+}
+
+.bmc-btn:hover {
+  background: var(--ink);
+  color: var(--yellow);
+}
